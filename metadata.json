@@ -1,0 +1,5 @@
+{
+  "name": "LuxeRide Car Booking",
+  "description": "A modern and sleek car booking platform. Browse a selection of luxury vehicles, sign up to manage your account, and book your next ride with ease. This application simulates user authentication and booking data management using local storage.",
+  "requestFramePermissions": []
+}
